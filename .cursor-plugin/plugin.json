@@ -5,7 +5,7 @@
   "version": "0.1.0",
   "author": {
     "name": "Atlassian",
-    "url": "https://atlassian.com"
+    "url": "https://atlassian.com/v2/mcp"
   },
   "homepage": "https://confluence.atlassian.com",
   "repository": "https://github.com/atlassian/atlassian-mcp-server",
